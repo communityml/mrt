@@ -1,0 +1,6 @@
+flask
+twilio
+psycopg2-binary
+httpx
+python-dotenv
+gunicorn
